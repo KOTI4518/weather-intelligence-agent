@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Weather intelligence local artifacts
+node_modules/
+frontend/dist/
+backend/test-results/
+backend/weather.db
+*.db
+.pytest_cache/
